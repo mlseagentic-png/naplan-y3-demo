@@ -183,7 +183,7 @@ It falls on field and tree,
 It rains on the umbrellas here,
 And on the ships at sea.
 
-Robert Louis Stevenson, "Rain", from A Child's Garden of Verses`},{id:"passage-0013",kind:"passage",title:"Lost Cat",text:`LOST CAT
+Robert Louis Stevenson, "Rain", from A Child's Garden of Verses`},{id:"passage-0013",kind:"poster",title:"Lost Cat",text:`LOST CAT
 Have you seen Pepper?
 
 Pepper is a small grey cat with a white tip on her tail and one white paw. She is very friendly, but she is scared of dogs.
