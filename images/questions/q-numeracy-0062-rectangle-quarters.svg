@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img">
+<title>A rectangle in 4 equal strips, 2 strips shaded</title>
+<rect x="0" y="0" width="200" height="200" fill="#ffffff"/>
+<rect x="10" y="50" width="45" height="100" fill="#60a5fa"/>
+<rect x="100" y="50" width="45" height="100" fill="#60a5fa"/>
+<rect x="10" y="50" width="180" height="100" fill="none" stroke="#334155" stroke-width="4"/>
+<line x1="55" y1="50" x2="55" y2="150" stroke="#334155" stroke-width="3"/>
+<line x1="100" y1="50" x2="100" y2="150" stroke="#334155" stroke-width="3"/>
+<line x1="145" y1="50" x2="145" y2="150" stroke="#334155" stroke-width="3"/>
+</svg>

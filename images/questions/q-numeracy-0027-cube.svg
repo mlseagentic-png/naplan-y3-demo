@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" width="260" height="260" role="img">
+<title>A cube</title>
+<rect x="0" y="0" width="260" height="260" fill="#ffffff"/>
+<polygon points="45,210 165,210 165,90 45,90" fill="#dbeafe"/>
+<polygon points="45,90 165,90 215,50 95,50" fill="#eff6ff"/>
+<polygon points="165,210 215,170 215,50 165,90" fill="#bfdbfe"/>
+<polygon points="45,210 165,210 215,170 215,50 95,50 45,90" fill="none" stroke="#334155" stroke-width="4" stroke-linejoin="round"/>
+<line x1="45" y1="90" x2="165" y2="90" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+<line x1="165" y1="90" x2="165" y2="210" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+<line x1="165" y1="90" x2="215" y2="50" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+</svg>

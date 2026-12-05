@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img">
+<title>A circle in 2 parts of different sizes, the smaller part shaded</title>
+<rect x="0" y="0" width="200" height="200" fill="#ffffff"/>
+<path d="M73.33,24.58 A80,80 0 0 0 73.33,175.42 Z" fill="#60a5fa"/>
+<circle cx="100" cy="100" r="80" fill="none" stroke="#334155" stroke-width="4"/>
+<line x1="73.33" y1="24.58" x2="73.33" y2="175.42" stroke="#334155" stroke-width="3"/>
+</svg>

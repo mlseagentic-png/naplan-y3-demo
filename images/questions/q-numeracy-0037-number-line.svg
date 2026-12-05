@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 140" width="560" height="140" role="img">
+<title>A number line with marks every 5</title>
+<rect x="0" y="0" width="560" height="140" fill="#ffffff"/>
+<line x1="26" y1="80" x2="534" y2="80" stroke="#334155" stroke-width="4"/>
+<polygon points="14,80 32,70 32,90" fill="#334155"/>
+<polygon points="546,80 528,70 528,90" fill="#334155"/>
+<line x1="70" y1="67" x2="70" y2="93" stroke="#334155" stroke-width="4"/>
+<line x1="140" y1="67" x2="140" y2="93" stroke="#334155" stroke-width="4"/>
+<line x1="210" y1="67" x2="210" y2="93" stroke="#334155" stroke-width="4"/>
+<line x1="280" y1="67" x2="280" y2="93" stroke="#334155" stroke-width="4"/>
+<line x1="350" y1="67" x2="350" y2="93" stroke="#334155" stroke-width="4"/>
+<line x1="420" y1="67" x2="420" y2="93" stroke="#334155" stroke-width="4"/>
+<line x1="490" y1="67" x2="490" y2="93" stroke="#334155" stroke-width="4"/>
+<text x="140" y="118" font-family="Lexend, Arial, sans-serif" font-size="24" font-weight="600" fill="#334155" text-anchor="middle" dominant-baseline="central">40</text>
+<text x="420" y="118" font-family="Lexend, Arial, sans-serif" font-size="24" font-weight="600" fill="#334155" text-anchor="middle" dominant-baseline="central">60</text>
+<text x="280" y="22" font-family="Lexend, Arial, sans-serif" font-size="30" font-weight="700" fill="#334155" text-anchor="middle" dominant-baseline="central">?</text>
+<line x1="280" y1="40" x2="280" y2="58" stroke="#334155" stroke-width="3"/>
+<polygon points="280,64 273,53 287,53" fill="#334155"/>
+</svg>

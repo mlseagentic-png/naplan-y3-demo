@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 280" width="640" height="280" role="img">
+<title>Two balanced scales</title>
+<rect x="0" y="0" width="640" height="280" fill="#ffffff"/>
+<text x="160" y="26" font-family="Lexend, Arial, sans-serif" font-size="22" font-weight="700" fill="#334155" text-anchor="middle" dominant-baseline="central">Scale 1</text>
+<rect x="155" y="78" width="10" height="166" fill="#334155"/><path d="M112,258 L138,244 L182,244 L208,258 Z" fill="#334155"/>
+<line x1="60" y1="78" x2="18" y2="144" stroke="#334155" stroke-width="2"/><line x1="60" y1="78" x2="102" y2="144" stroke="#334155" stroke-width="2"/><path d="M12,144 Q60,170 108,144 Z" fill="#e2e8f0" stroke="#334155" stroke-width="3" stroke-linejoin="round"/>
+<line x1="260" y1="78" x2="218" y2="144" stroke="#334155" stroke-width="2"/><line x1="260" y1="78" x2="302" y2="144" stroke="#334155" stroke-width="2"/><path d="M212,144 Q260,170 308,144 Z" fill="#e2e8f0" stroke="#334155" stroke-width="3" stroke-linejoin="round"/>
+<line x1="60" y1="78" x2="260" y2="78" stroke="#334155" stroke-width="7" stroke-linecap="round"/><circle cx="160" cy="78" r="8" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<g class="apple"><circle cx="41" cy="129" r="17" fill="#f87171" stroke="#334155" stroke-width="3"/><path d="M41,114 q2,-9 6,-11" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round"/><ellipse cx="49" cy="108" rx="6" ry="3" fill="#4ade80" stroke="#334155" stroke-width="2" transform="rotate(-25 49 108)"/></g>
+<g class="apple"><circle cx="79" cy="129" r="17" fill="#f87171" stroke="#334155" stroke-width="3"/><path d="M79,114 q2,-9 6,-11" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round"/><ellipse cx="87" cy="108" rx="6" ry="3" fill="#4ade80" stroke="#334155" stroke-width="2" transform="rotate(-25 87 108)"/></g>
+<g class="melon"><ellipse cx="260" cy="119" rx="40" ry="28" fill="#86efac" stroke="#334155" stroke-width="3"/><path d="M238,94 Q230.3,119 238,144" fill="none" stroke="#166534" stroke-width="2.5"/><path d="M252,94 Q249.2,119 252,144" fill="none" stroke="#166534" stroke-width="2.5"/><path d="M268,94 Q270.8,119 268,144" fill="none" stroke="#166534" stroke-width="2.5"/><path d="M282,94 Q289.7,119 282,144" fill="none" stroke="#166534" stroke-width="2.5"/></g>
+<text x="480" y="26" font-family="Lexend, Arial, sans-serif" font-size="22" font-weight="700" fill="#334155" text-anchor="middle" dominant-baseline="central">Scale 2</text>
+<rect x="475" y="78" width="10" height="166" fill="#334155"/><path d="M432,258 L458,244 L502,244 L528,258 Z" fill="#334155"/>
+<line x1="380" y1="78" x2="338" y2="144" stroke="#334155" stroke-width="2"/><line x1="380" y1="78" x2="422" y2="144" stroke="#334155" stroke-width="2"/><path d="M332,144 Q380,170 428,144 Z" fill="#e2e8f0" stroke="#334155" stroke-width="3" stroke-linejoin="round"/>
+<line x1="580" y1="78" x2="538" y2="144" stroke="#334155" stroke-width="2"/><line x1="580" y1="78" x2="622" y2="144" stroke="#334155" stroke-width="2"/><path d="M532,144 Q580,170 628,144 Z" fill="#e2e8f0" stroke="#334155" stroke-width="3" stroke-linejoin="round"/>
+<line x1="380" y1="78" x2="580" y2="78" stroke="#334155" stroke-width="7" stroke-linecap="round"/><circle cx="480" cy="78" r="8" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<g class="melon"><ellipse cx="380" cy="119" rx="40" ry="28" fill="#86efac" stroke="#334155" stroke-width="3"/><path d="M358,94 Q350.3,119 358,144" fill="none" stroke="#166534" stroke-width="2.5"/><path d="M372,94 Q369.2,119 372,144" fill="none" stroke="#166534" stroke-width="2.5"/><path d="M388,94 Q390.8,119 388,144" fill="none" stroke="#166534" stroke-width="2.5"/><path d="M402,94 Q409.7,119 402,144" fill="none" stroke="#166534" stroke-width="2.5"/></g>
+<g class="plum"><circle cx="556" cy="135" r="11" fill="#a78bfa" stroke="#334155" stroke-width="2.5"/><path d="M556,124 l2,-5" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/></g>
+<g class="plum"><circle cx="580" cy="135" r="11" fill="#a78bfa" stroke="#334155" stroke-width="2.5"/><path d="M580,124 l2,-5" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/></g>
+<g class="plum"><circle cx="604" cy="135" r="11" fill="#a78bfa" stroke="#334155" stroke-width="2.5"/><path d="M604,124 l2,-5" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/></g>
+<g class="plum"><circle cx="568" cy="114" r="11" fill="#a78bfa" stroke="#334155" stroke-width="2.5"/><path d="M568,103 l2,-5" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/></g>
+<g class="plum"><circle cx="592" cy="114" r="11" fill="#a78bfa" stroke="#334155" stroke-width="2.5"/><path d="M592,103 l2,-5" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/></g>
+<g class="plum"><circle cx="580" cy="93" r="11" fill="#a78bfa" stroke="#334155" stroke-width="2.5"/><path d="M580,82 l2,-5" stroke="#334155" stroke-width="2.5" stroke-linecap="round"/></g>
+</svg>

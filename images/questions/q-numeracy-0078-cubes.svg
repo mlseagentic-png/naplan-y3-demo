@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 300" width="380" height="300" role="img">
+<title>A solid block of cubes</title>
+<rect x="0" y="0" width="380" height="300" fill="#ffffff"/>
+<polygon points="70,234 250,234 250,114 70,114" fill="#dbeafe"/>
+<polygon points="70,114 250,114 310,66 130,66" fill="#eff6ff"/>
+<polygon points="250,234 310,186 310,66 250,114" fill="#bfdbfe"/>
+<line x1="130" y1="234" x2="130" y2="114" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="130" y1="114" x2="190" y2="66" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="190" y1="234" x2="190" y2="114" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="190" y1="114" x2="250" y2="66" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="70" y1="174" x2="250" y2="174" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="250" y1="174" x2="310" y2="126" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="100" y1="90" x2="280" y2="90" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<line x1="280" y1="210" x2="280" y2="90" stroke="#334155" stroke-width="3" stroke-linecap="round"/>
+<polygon points="70,234 250,234 310,186 310,66 130,66 70,114" fill="none" stroke="#334155" stroke-width="4" stroke-linejoin="round"/>
+<line x1="70" y1="114" x2="250" y2="114" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+<line x1="250" y1="114" x2="250" y2="234" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+<line x1="250" y1="114" x2="310" y2="66" stroke="#334155" stroke-width="4" stroke-linecap="round"/>
+</svg>

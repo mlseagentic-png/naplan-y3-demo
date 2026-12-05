@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260" role="img">
+<title>A balance scale with an apple and a melon</title>
+<rect x="0" y="0" width="400" height="260" fill="#ffffff"/>
+<rect x="195" y="62" width="10" height="164" fill="#334155"/><path d="M152,240 L178,226 L222,226 L248,240 Z" fill="#334155"/>
+<line x1="63.06" y1="32.89" x2="14.06" y2="98.89" stroke="#334155" stroke-width="2"/><line x1="63.06" y1="32.89" x2="112.06" y2="98.89" stroke="#334155" stroke-width="2"/><path d="M8.06,98.89 Q63.06,124.89 118.06,98.89 Z" fill="#e2e8f0" stroke="#334155" stroke-width="3" stroke-linejoin="round"/>
+<line x1="336.94" y1="91.11" x2="287.94" y2="157.11" stroke="#334155" stroke-width="2"/><line x1="336.94" y1="91.11" x2="385.94" y2="157.11" stroke="#334155" stroke-width="2"/><path d="M281.94,157.11 Q336.94,183.11 391.94,157.11 Z" fill="#e2e8f0" stroke="#334155" stroke-width="3" stroke-linejoin="round"/>
+<line x1="63.06" y1="32.89" x2="336.94" y2="91.11" stroke="#334155" stroke-width="7" stroke-linecap="round"/><circle cx="200" cy="62" r="8" fill="#ffffff" stroke="#334155" stroke-width="3"/>
+<g class="apple"><circle cx="63.06" cy="83.89" r="17" fill="#f87171" stroke="#334155" stroke-width="3"/><path d="M63.06,68.89 q2,-9 6,-11" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round"/><ellipse cx="71.06" cy="62.89" rx="6" ry="3" fill="#4ade80" stroke="#334155" stroke-width="2" transform="rotate(-25 71.06 62.89)"/></g>
+<g class="melon"><ellipse cx="336.94" cy="132.11" rx="40" ry="28" fill="#86efac" stroke="#334155" stroke-width="3"/><path d="M314.94,107.11 Q307.24,132.11 314.94,157.11" fill="none" stroke="#166534" stroke-width="2.5"/><path d="M328.94,107.11 Q326.14,132.11 328.94,157.11" fill="none" stroke="#166534" stroke-width="2.5"/><path d="M344.94,107.11 Q347.74,132.11 344.94,157.11" fill="none" stroke="#166534" stroke-width="2.5"/><path d="M358.94,107.11 Q366.64,132.11 358.94,157.11" fill="none" stroke="#166534" stroke-width="2.5"/></g>
+<text x="63.06" y="134.89" font-family="Lexend, Arial, sans-serif" font-size="22" font-weight="600" fill="#334155" text-anchor="middle" dominant-baseline="central">apple</text>
+<text x="336.94" y="193.11" font-family="Lexend, Arial, sans-serif" font-size="22" font-weight="600" fill="#334155" text-anchor="middle" dominant-baseline="central">melon</text>
+</svg>

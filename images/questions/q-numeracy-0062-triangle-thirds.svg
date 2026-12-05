@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" role="img">
+<title>A triangle in 3 equal parts, 1 part shaded</title>
+<rect x="0" y="0" width="200" height="200" fill="#ffffff"/>
+<polygon points="100,22 15,172 71.67,172" fill="#60a5fa"/>
+<polygon points="100,22 15,172 185,172" fill="none" stroke="#334155" stroke-width="4" stroke-linejoin="round"/>
+<line x1="100" y1="22" x2="71.67" y2="172" stroke="#334155" stroke-width="3"/>
+<line x1="100" y1="22" x2="128.33" y2="172" stroke="#334155" stroke-width="3"/>
+</svg>
